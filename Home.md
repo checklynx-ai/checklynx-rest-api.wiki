@@ -1,2 +1,2 @@
 Welcome to the checklynx-rest-api wiki!
-[https](https://checklynx.com/)
+[checklynx.com](https://checklynx.com/)
